@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./css/index.css">
+    <link href="https://fonts.googleapis.com/css?family=Barlow&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet">
+    
+    <script src="./js/index.js" defer></script>
+    <script src="./js/login.js" defer></script>
+    <script src="./js/lateral-menu.js" defer></script>
+    <title>Login</title>
+</head>
+    <style>
+        body{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly
+        }
+
+        form{
+            width: 90%;
+            height: 20%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center
+        }
+
+        form div input{
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid var(--amarelo);
+            text-align: center;
+            font-size: 1.3em;
+            padding: 1vh;
+            color: #747171;
+        }
+        form a{
+            text-align: center;
+        }
+        .button{
+            width: 90%;
+        }
+        
+    </style>
+<body>
+    <img src="./img/logo.png">
+
+    <form>
+        <div>
+                <input type="text" name="email" placeholder="Email" id="email">
+                <input type="password" name="senha" placeholder="Senha" id="senha">
+        </div>
+        
+        
+    </form>
+    <button class="button">Entrar</button>
+    <span class="response"></span>
+</body>
+</html>

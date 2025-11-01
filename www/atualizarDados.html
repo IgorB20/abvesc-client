@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/atualizarDados.js" defer></script>
+    <link href="https://fonts.googleapis.com/css?family=Barlow&display=swap" rel="stylesheet">
+    <title>Atualizar dados</title>
+    <style>
+       *{
+        font-family: 'Barlow', sans-serif;
+       }
+       form{
+           width: 20%;
+       }
+       
+        .form-group{
+            /* width: 20%; */
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <div class="form-group">
+            <label for="nome">Nome:</label>
+            <input type="text" name="nome" id="nome">
+        </div>
+
+        <div class="form-group">
+            <label for="nome">Email:</label>
+            <input type="text" name="email" id="email">
+        </div>
+
+        <div class="form-group">
+            <label for="nome">Nova senha:</label>
+            <input type="password" name="senha" id="senha">
+        </div>
+      
+    </form>
+    <button>Atualizar Dados</button>
+    
+</body>
+</html>

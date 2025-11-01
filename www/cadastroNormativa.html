@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./css/index.css">
+    <link rel="stylesheet" type="text/css" href="./css/cadastroNormativa.css">
+    <script src="https://kit.fontawesome.com/b0184c7f38.js"></script>
+    
+   
+    <script src="./js/index.js" defer></script>
+    <script src="./js/lateral-menu.js" defer></script>
+    <script src="./js/cadastroNormativas.js" defer></script>
+    
+
+    <link href="https://fonts.googleapis.com/css?family=Barlow&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet">
+    <title>Cadastrar Normativa</title>
+</head>
+<body>
+       
+    <main>
+        <section>
+            <h2>Cadastro de arquivos<i class="fas fa-file-upload"></i></h2>
+            
+            <form enctype="multipart/form-data"> 
+                <input type="text" placeholder="Nome do arquivo" name="nome" id="nome-input" required>
+
+                <label for='input-file' class="button">Selecionar arquivo</label>
+                <input type="file" name="filetoupload" id="input-file">
+                
+                <span id='file-name'></span>
+                <div class="checkboxes">
+                    <label for="type">Escolha o tipo do arquivo: </label>
+                    <select name="type" id="type">
+                        <option value="1">normativa pronta</option>
+                        <option value="2">normativa em consulta pública</option>
+                        <option value="3">apostila</option>
+                        <option value="4">nota técnica</option>
+                    </select>
+                    <!-- <div><input type="radio" id="checkbox1" name="pronta" checked>Cadastrar como normativa pronta</div> 
+                     <div><input type="radio" id="checkbox2" name="analise">Cadastrar como normativa em consulta pública</div>
+                     <div><input type="radio" id="checkbox3" name="apostila">Cadastrar como apostila</div>
+                     <div><input type="radio" id="checkbox4" name="nota-tecnica">Cadastrar como nota técnica</div>  -->
+                </div>
+                
+
+                <!-- <input type="submit" class="button" value="Cadastrar"> -->
+                
+            </form>
+            <button class="button cadastrar">Cadastrar</button>
+            
+        </section>
+        <span id="response">
+            <div class="circle-loading"></div>
+        </span>
+        
+    </main>
+  
+</body>
+</html>

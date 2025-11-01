@@ -1,0 +1,131 @@
+main{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center
+}
+
+main section{
+    width: 100%;
+    height:70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+
+}
+section h2{
+    width: 90%;
+    font-size: 6vw;
+    color: #464444;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+input[type="text"]{
+    width: 90%;
+    font-size: 1.2em;
+    border: none;
+    border-bottom: 1px solid var(--amarelo);
+    padding: 1vw;
+}
+
+main section form{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around
+}
+
+input[type='file'] {
+    display: none
+}
+
+.button{
+    width: 90%;
+
+}
+
+label{
+    text-align: center
+}
+form div{
+    width: 90%;
+}
+
+
+#file-name{
+    
+    display: none;
+    border-bottom: 1px solid var(--amarelo);
+    padding: 2vw;
+    width: 90%
+}
+
+.checkboxes div{
+    margin: 2vw
+}
+
+#response{
+    position: absolute;
+    width: 100%;
+    bottom: 10%;
+    display: flex;
+    justify-content: center
+}
+#type{
+    margin-top: 2vh;
+    font-size: 1.2em;
+}
+
+/* .circle-loading{
+    width: 30px;
+    height: 30px;
+    border-radius: 40px;
+    box-sizing: border-box;
+    border: solid 3px rgba(66, 60, 105, 0.2);
+    border-top-color: var(--amarelo);
+    animation: spin 1s infinite linear;
+    position: absolute;
+    display: none;
+} */
+
+.sucess{
+    color: green;
+}
+.error{
+    color: red;
+}
+
+.empty-field-issue{
+    text-align: center;
+    position: absolute;
+    bottom: 50%;
+    width: 90%;
+    height: 20%;
+    margin: 0 auto;
+    display: block;
+}
+
+/* @keyframes spin { 
+    100% { 
+      transform: rotate(360deg); 
+    } 
+  } 
+
+  @keyframes hide { 
+   0%{
+       opacity: 1;
+   }
+    50%{
+    opacity: 0.5;
+    }
+    100%{
+        opacity: 0
+    } 
+  }  */

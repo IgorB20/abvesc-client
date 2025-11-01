@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./css/index.css">
+    <script src="https://kit.fontawesome.com/b0184c7f38.js"></script>
+    <script src="./js/index.js" defer></script>
+    <script src="./js/lateral-menu.js" defer></script>
+    <script src="./js/home.js" defer></script>
+    <link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet">
+    <title>Página Inicial</title>
+</head>
+<style>
+    :root {
+        /* --amarelo: rgb(198,151,9); */
+        --cinzaTexto: #929191;
+        --amarelo: rgb(223, 173, 98);
+    }
+
+    body {
+        background: rgb(248, 243, 243)
+    }
+
+    main {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 70px;
+    }
+
+    .card {
+        width: 95%;
+        padding: 3vw;
+        background: #fff;
+        margin-bottom: 2vh;
+        border-radius: 4px;
+        box-shadow: 0 0 4px 1px #b6b3b3;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card h1 {
+        color: #3f3c3c
+    }
+
+    .card h1::before {
+        content: "";
+        width: 3px;
+        height: 28px;
+        background: var(--amarelo);
+        position: absolute;
+        left: 3.5%;
+
+    }
+
+    .card p {
+        color: var(--cinzaTexto)
+    }
+    .eventos {
+        width: 95%;
+        padding: 3vw;
+        background: #fff;
+        margin-bottom: 2vh;
+        border-radius: 4px;
+        box-shadow: 0 0 4px 1px #b6b3b3;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .eventos h1 {
+        color: #3f3c3c
+    }
+
+    .eventos h1::before {
+        content: "";
+        width: 3px;
+        height: 28px;
+        background: var(--amarelo);
+        position: absolute;
+        left: 3.5%;
+
+    }
+
+    .eventos p {
+        color: var(--cinzaTexto)
+    }
+
+    .card-header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .fa-file-download {
+        color: #666464;
+        font-size: 2em
+    }
+
+    .card-list li{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5vw 0;
+        border-bottom: 1px solid #d4d4d4;
+        color: #757272
+    }
+    .fa-file-pdf{
+        color: #666464
+    }
+    .fa-sort-down{
+        color: #666464;
+        font-size: 2em;
+        margin-bottom: 2.5vh
+    }
+    .fa-calendar-day{
+        color: #666464;;
+        font-size: 2em
+    }
+    .events-list li{
+        color: #757272;
+        padding: 5vw 0;
+        border-bottom: 1px solid #d4d4d4
+    }
+    #warning{
+        color: #5f4343;
+       
+    }
+    .fa-exclamation-circle{
+        margin-right:2vw ;
+    }
+    #em-consulta-publica p{
+        margin-bottom: 2vh;
+    }
+    /* #warning */
+</style>
+
+<body>
+    <div class="behind-box">
+
+    </div>
+    <div class="lateral-menu">
+        <!-- MENU DOS "CHEFES" DO APP -->
+        <!-- <a href="./login.html">Corporações</a>
+                        <a href="./login.html">História</a>
+                        <a href="./login.html">Cadastrar normativa</a>
+                        <a href="./login.html">Cadastrar evento</a>
+                        <a href="./login.html">Sair<i class="fas fa-sign-out-alt" style="margin-left: 3vw"></i></a> -->
+
+        <!-- MENU DOS MEMBROS E DA COMUNIDADE -->
+        <!-- <a href="./login.html">Corporações</a>
+                        <a href="./login.html">História</a>
+                        <a href="./login.html">Sair<i class="fas fa-sign-out-alt" style="margin-left: 3vw"></i></a> -->
+    </div>
+    <!-- <header>
+        <div>
+            <img src="./menu-bars.png" class="menu-bars">
+            <div style="width: 45%; display: flex; justify-content: flex-end;">
+
+                <img src="./logo3.png" style="width: 125px;">
+            </div>
+
+
+        </div>
+
+
+    </header> -->
+
+    <main>
+        <section class="eventos">
+            <div class="card-header">
+                <div>
+                    <h1>Eventos</h1>
+                    <p>clique para expandir</p>
+                </div>
+                <i class="fas fa-calendar-day"></i>
+            </div>
+            <div class="events-list">
+                  
+                </div>
+
+        </section>
+
+       
+
+        <!-- <section class="box normativas"> -->
+            <!-- <div class="box-header">
+                <div>
+                    <h1>Normativas</h1>
+                    <p>normativas aprovadas</p>
+                </div>
+                <i class="fas fa-sort-down"></i>
+            </div>-->
+            <!-- <div class="normativas-list"> -->
+                <!-- <li>IN 02  INFRAÇÕES ADMINISTRATIVAS<i class="fas fa-file-pdf"></i></li>
+                <li>IN 02  INFRAÇÕES ADMINISTRATIVAS<i class="fas fa-file-pdf"></i></li>
+                <li>IN 03  CARGA DE INCÊNDIO<i class="fas fa-file-pdf"></i></li> -->
+              
+            <!-- </div>  -->
+        <!-- </section>  -->
+        <section class="apostila card">
+            <!-- <div class="box-header">
+                <div>
+                    <h1>Apostila</h1>
+                    <p>clique para visualizar</p>
+                </div>
+
+                <i class="fas fa-file-download"></i>
+            </div> -->
+          
+        </section>
+        <section class="notas-tecnicas card">
+            <!-- <div class="box-header">
+                <div>
+                    <h1>Apostila</h1>
+                    <p>clique para visualizar</p>
+                </div>
+
+                <i class="fas fa-file-download"></i>
+            </div> -->
+          
+        </section>
+        <section class="card normativas" id="em-consulta-publica">
+                <!-- <div class="box-header">
+                    <div>
+                        <h1>Em análise</h1>
+                        <p>normativas em análise</p>
+                    </div>
+                    <i class="fas fa-sort-down"></i>
+                </div>-->
+                <!-- <div class="normativas-list"> -->
+                    <!-- <li>IN 06  SISTEMA PREVENTIVO POR EXTINTORES<i class="fas fa-file-pdf"></i></li>
+                    <li>IN 15  SISTEMA DE CHUVEIROS AUTOMÁTICOS (SPRINKLERS)<i class="fas fa-file-pdf"></i></li>
+                    <li>IN 03  CARGA DE INCÊNDIO<i class="fas fa-file-pdf"></i></li> -->
+                  
+                <!-- </div>  -->
+            </section>
+
+            
+        <section class="card normativas">
+                <!-- <div class="box-header">
+                    <div>
+                        <h1>Em votação</h1>
+                        <p>normativas em votação</p>
+                    </div>
+                    <i class="fas fa-sort-down"></i>
+                </div>-->
+                <!-- <div class="normativas-list"> -->
+                    <!-- <li>IN 31  PLANO DE EMERGÊNCIA <i class="fas fa-file-pdf"></i></li>
+                    <li>IN 33  PARQUES AQUÁTICOS, PISCINAS E CONGÊNERES<i class="fas fa-file-pdf"></i></li>
+                    <li>IN 03  CARGA DE INCÊNDIO<i class="fas fa-file-pdf"></i></li> -->
+                  
+                <!-- </div>  -->
+            </section>
+
+         
+             
+    </main>
+
+</body>
+
+</html>

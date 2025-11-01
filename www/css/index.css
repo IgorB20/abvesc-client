@@ -1,0 +1,122 @@
+:root{
+    /* --amarelo: rgb(198,151,9); */
+    --cinzaTexto: #929191;
+    --amarelo: rgb(223,173,98);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    font-family: 'Raleway', sans-serif;
+    text-decoration: none;
+    list-style-type: none;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 50px;
+    /* background: var(--amarelo); */
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 5px 2px #c2c0c0;
+}
+header div{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h2{
+    height: 100%;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-bars{
+    width: 20px;
+    height: 25px;
+}
+.button{
+    background: none;
+    border: none;
+    color: #fff;
+    background: var(--amarelo);
+    font-size: 1.3em;
+    padding: 1.5vh 1vh;
+    
+}
+
+.behind-box{
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    display: none;
+    opacity: 0.6;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.lateral-menu{
+    width: 60%;
+    height: 100vh;
+    position: fixed;
+    left: -60%;
+    background: #f5f0f0;
+    padding: 2vw;
+    transition:0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 20
+}
+
+.lateral-menu a{
+    width: 100%;
+    color: #756f6f;
+    text-align: left;
+    font-size: 1.2em;
+    margin: 2vh 0;
+    border-bottom: 1px solid #d4d4d4;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 1em; 
+
+}
+
+.lateral-menu a:hover{
+    color: #9e9797
+}
+
+.circle-loading{
+    width: 30px;
+    height: 30px;
+    border-radius: 40px;
+    box-sizing: border-box;
+    border: solid 3px rgba(66, 60, 105, 0.2);
+    border-top-color: var(--amarelo);
+    animation: spin 0.5s infinite linear;
+    /* position: absolute; */
+    
+    display: none;
+}
+
+
+@keyframes spin { 
+    100% { 
+      transform: rotate(360deg); 
+    } 
+  } 

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./css/index.css">
+    <link rel="stylesheet" type="text/css" href="./css/cadastroNormativa.css">
+    <script src="https://kit.fontawesome.com/b0184c7f38.js"></script>
+    
+   
+    <script src="./js/index.js" defer></script>
+    <script src="./js/lateral-menu.js" defer></script>
+    <script src="./js/cadastroUsuarios.js" defer></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Barlow&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet">
+    <title>Cadastrar Usuario</title>
+    <style>
+        select{
+            width: 90%;
+            font-size: 1.2em
+        }
+      h2{
+          width: 90%;
+         display: flex;
+         justify-content: space-between;
+         color: #464444;
+      }
+    </style>
+</head>
+<body>
+       
+    <main>
+        <section>
+            <h2>Cadastro de usuários <i class="fas fa-user"></i></h2>
+            
+            <form>
+                <div class="form-group">
+                    <label for="nome-input">Nome:</label>
+                        <input type="text" placeholder="Ex: Marcelo" name="nome" id="nome-input" required>
+                </div> 
+                <div class="form-group">
+                    <label for="email-input">Email:</label>
+                        <input type="text" placeholder="Ex: marcelo@gmail.com" name="email" id="email-input" required>
+                </div> 
+                
+               
+                
+                <div> 
+                        <label for="user-type">Tipo de usuário:</label>
+                        <select name="user-type" id="user-type">
+                                <option value="1">Corporação</option>
+                                <option value="2">Administrador</option>
+                            </select>
+                </div>
+               
+            </form>
+            <button class="button cadastrar">Cadastrar</button>
+            
+        </section>
+        <span id="response">
+            <span id="response-message"></span>
+            <div class="circle-loading"></div>
+        </span>
+        
+    </main>
+  
+</body>
+</html>

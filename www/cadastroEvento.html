@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./css/index.css">
+    <!-- <link rel="stylesheet" type="text/css" href="./css/cadastroNormativa.css"> -->
+    <script src="https://kit.fontawesome.com/b0184c7f38.js"></script>
+    
+   
+    <script src="./js/index.js" defer></script>
+    <script src="./js/lateral-menu.js" defer></script>
+    <script src="./js/cadastroEvento.js" defer></script>
+
+    <!-- <link href="https://fonts.googleapis.com/css?family=Barlow&display=swap" rel="stylesheet"> -->
+    <link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet">
+    <title>Cadastrar de Eventos</title>
+    <style>
+        main{
+            width: 90%;
+            margin-top: 70px
+        }
+      .form-item{
+          display: flex;
+          flex-direction: column;
+          margin: 5vh 0
+      }
+      .form-item input{
+          border: none;
+          border-bottom: 1px solid var(--amarelo);
+          font-size: 1.2em
+      }
+      input[type='file']{
+          border:none
+      }
+      /* .circle-loading{
+       position: relative;
+      } */
+    </style>
+</head>
+<body>
+       
+    <main>
+        <section>
+            <h2>Cadastro de evento</h2>
+            
+            <form enctype="multipart/form-data"> 
+                <div class="form-item">
+                    <label for="nome-input">Título:</label>
+                        <input type="text" placeholder="Ex: reunião da corporação" name="titulo" id="title-input" required>
+                </div>
+                <div class="form-item">
+                    <label for="descricao-input">Descrição:</label>
+                    <textarea type="text" id="description-input" name="descricao" rows="5"></textarea>
+                </div>
+               <div class="form-item">
+                   <label for="data-input">Data:</label>
+                    <input type="date" id="data-input" name="data">         
+               </div>
+               <div class="form-item">
+                   <label for="time-input">Horário</label>
+                   <input type="text" name="time" placeholder="Ex: 15:30" id="time-input">
+               </div>
+               <div class="form-item">
+                    <label for="time-input">Local:</label>
+                    <input type="text" name="local" placeholder="Ex: Rua das Flores Nº520" id="location-input">
+                </div>
+                <div class="form-item">
+                    <label for="image-input">Anexar arquivo para evento:(Opcional)</label>
+                    <input type="file" name="filetoupload">
+                </div>
+               
+                
+                <!-- <div> 
+                        <label for="user-type" style="font-size: 1.5em;">Tipo de usuário:</label>
+                        <select name="user-type" id="user-type">
+                                <option value="1">Usuário comum</option>
+                                <option value="2">Chefe</option>
+                                <option value="3">Administrador</option>
+                            </select>
+                </div>
+                -->
+            </form>
+            <div style="display: flex; justify-content: space-between">
+                    <button class="button cadastrar">Cadastrar</button>
+                    <span id="response">
+                            <span id="response-message"></span>
+                            <div class="circle-loading"></div>
+                        </span>
+            </div>
+            
+            
+        </section>
+        
+        
+    </main>
+  
+</body>
+</html>
